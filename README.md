@@ -1,4 +1,7 @@
-# buffer-stream
+
+<h1 align="center"><strong>Buffer-Stream</strong></h1>
+
+
 
 A minimal Node.js HTTP server that demonstrates **request body buffering** and form handling. Submit a name via the form; it’s written to a file and can be read back. No framework — plain `http` and `fs`.
 
